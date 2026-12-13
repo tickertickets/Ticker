@@ -29,7 +29,6 @@ Ticker is a social platform for movie enthusiasts. It provides ticket-style movi
 | Service | URL |
 |---|---|
 | Frontend | https://ticker-tickets.vercel.app |
-| API | https://ticker-api-server.onrender.com |
 
 ## Repository Structure
 
@@ -115,7 +114,6 @@ Ticker เป็นแพลตฟอร์มสังคมสำหรับ�
 | Service | URL |
 |---|---|
 | Frontend | https://ticker-tickets.vercel.app |
-| API | https://ticker-api-server.onrender.com |
 
 ## โครงสร้าง Repository
 
